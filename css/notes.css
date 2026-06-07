@@ -1,0 +1,45 @@
+body {
+  background-color: #0f172a;
+  color: white;
+}
+
+body.light-mode {
+  background-color: #f9f9f9;
+  color: black;
+}
+
+/* 如果你想让每个 section 也跟着变色，可以加 */
+body.light-mode section {
+  background-color: #e0e0e0;
+  color: black;
+}
+
+#theme-btn{
+    position:fixed;
+    top:20px;
+    right:20px;
+
+    background:#2563eb;
+    color:white;
+
+    padding:10px 20px;
+
+    border:none;
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+
+.navbar{
+    background:#0b1200;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.navbar a{
+    color:white;
+    margin-right:20px;
+    text-decoration:none;
+}

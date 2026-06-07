@@ -1,0 +1,159 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Digital Base</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<button id="theme-btn">
+    Theme
+</button>
+
+<div class="main-card">
+
+<h1> My Digital Base</h1>
+
+<h2 id="clock"></h2>
+
+<p>
+Learning Linux + Docker + VPS + Web
+</p >
+
+
+<section>
+    <h2>About Me</h2>
+    <p>Learning Web Development.</p>
+</section>
+
+<hr>
+
+  <div class="navbar">
+
+<a href="index.html">Home</a>
+<a href="services.html">Services</a>
+<a href="projects.html">Projects</a>
+<a href="notes.html">Notes</a>
+<a href="tasks.html">Tasks</a>
+<a href="contact.html">Contact</a>
+
+  </div>
+
+<hr>
+
+  <section class="servies-section">
+
+<h2> Services</h2>
+
+<ul>
+<li>
+<a href="http://45.76.184.252:9000">
+Open Portainer
+</a>
+</li>
+<li>
+<button onclick="
+document.getElementById('title').innerText='System Activated';
+setTimeout(function(){
+    window.location.href='http://45.76.184.252:3001';
+}, 1000);
+">
+Launch Uptime Kuma
+</button>
+</li>
+<li>Nginx</li>
+</ul>
+
+    <div class="service-card">
+
+<h3>Portainer</h3>
+
+<p>Docker Container Manager</p>
+
+<a href="http://45.76.184.252:9000">
+Open Dashboard
+</a>
+
+    </div>
+ 
+  </section>
+  
+  <section class="goals-section">
+ 
+<h2> Goals</h2>
+
+<ul>
+<li>Understand the Internet</li>
+<li>Build my own Projects</li>
+<li>Become a Digital Builder</li>
+</ul>
+   
+  <div class="online">
+    
+<h3>Portainer</h3>
+<p>Status: Online</p>
+  
+  </div>
+
+  </section>
+
+<img src="images/bg1.jpg"
+width="100%"
+style="border-radius:12px;"
+>
+
+<button onclick="
+let img=document.querySelector('img');
+
+if(img.style.display=='none'){
+    img.style.display='block';
+}else{
+    img.style.display='none';
+}
+">
+Toggle Image
+</button>
+
+<br><br>
+
+<h1 id="title">My Digital Base</h1>
+
+<a href="services.html ">
+Open Services
+</a >
+
+<button onclick="
+document.getElementById('title').innerText='System Activated';
+setTimeout(function(){
+    window.location.href='http://45.76.184.252:9000';
+}, 1000);
+">
+Launch Portainer
+</button>
+
+<button onclick="
+this.style.background='red'
+">
+Click Me
+</button>
+
+<button>
+<a href="contact.html">Contact</a>
+</button>
+
+<footer>
+<li>Built on Ubuntu + Vultr + Docker</li>
+<li><button>
+<a href="contact.html">Contact</a>
+</button></li>
+</footer>
+
+</div>
+<script src="js/theme.js" defer></script>
+</body>
+
+</html>

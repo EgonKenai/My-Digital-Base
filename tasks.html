@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tasks</title>
+
+    <link rel="stylesheet" href="css/style.css">
+   
+</head>
+
+<body>
+
+<button id="theme-btn">
+    Theme
+</button>
+
+<div class="main-card">
+
+    <h1>Today's Tasks</h1>
+
+    <hr>
+
+    <div class="navbar">
+
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="projects.html">Projects</a>
+        <a href="notes.html">Notes</a>
+        <a href="tasks.html">Tasks</a>
+        <a href="contact.html">Contact</a>  
+    </div>
+
+    <hr>
+
+<p id="task1">[ ] Learn JavaScript</p>
+<button onclick="toggleTask('task1', 'Learn JavaScript')">
+    Complete
+</button>
+
+<br><br>
+
+<p id="task2">[ ] Build Website</p>
+<button onclick="toggleTask('task2', 'Build Website')">
+    Complete
+</button>
+
+<br><br>
+
+<p id="task3">[ ] Learn Debugging</p>
+<button onclick="toggleTask('task3', 'Learn Debugging')">
+    Complete
+</button>
+
+</div>
+
+ <script src="js/tasks.js" defer></script>
+ <script src="js/theme.js" defer></script>
+
+</body>
+
+</html>

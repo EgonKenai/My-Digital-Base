@@ -1,0 +1,65 @@
+body {
+    background:#0f172a;
+    color:white;
+    font-family:Arial;
+    margin:0;
+    padding:40px;
+}
+
+/* 默认深色主题 */
+body {
+    background-color: #0f172a;
+    color: white;
+}
+
+/* 浅色主题 */
+.light-mode {
+    background-color: #f9f9f9;
+    color: black;
+}
+
+#theme-btn{
+    position:fixed;
+    top:20px;
+    right:20px;
+
+    background:#2563eb;
+    color:white;
+
+    padding:10px 20px;
+
+    border:none;
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.service-card {
+    background:#1f1e33;
+    padding:10px;
+    border-radius:20px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.navbar{
+    background:#0b1200;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.navbar a{
+    color:white;
+    margin-right:20px;
+    text-decoration:none;
+}
+
+.projects-container {
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
